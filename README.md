@@ -1,4 +1,4 @@
-# IPTV [![update](https://github.com/iptv-org/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/iptv-org/iptv/actions/workflows/update.yml)
+# IPTV [![update](https://github.com/jfvip/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/jfvip/iptv/actions/workflows/update.yml)
 
 <!-- @auto-generated locales:start -->
 
@@ -35,7 +35,7 @@ The main playlist containing all channels available in the repository can be fou
 <!-- @auto-generated playlists/main/index:start -->
 
 ```
-https://iptv-org.github.io/iptv/index.m3u
+https://jfvip.github.io/iptv/index.m3u
 ```
 
 <!-- @auto-generated playlists/main/index:end -->
@@ -52,7 +52,7 @@ All channel data is taken from the [iptv-org/database](https://github.com/iptv-o
 
 ## API
 
-The API documentation can be found in the [iptv-org/api](https://github.com/iptv-org/api) repository.
+Public playlists generated from `streams/` are deployed to `https://jfvip.github.io/iptv/`. This fork no longer pushes data to `iptv-org/api`.
 
 ## Resources
 
@@ -60,7 +60,7 @@ Links to other useful IPTV-related resources can be found in the [iptv-org/aweso
 
 ## Discussions
 
-If you have a question or idea, welcome to the [Discussions](https://github.com/orgs/iptv-org/discussions).
+If you have a question or idea, welcome to the [Discussions](https://github.com/jfvip/iptv/discussions).
 
 ## FAQ
 
@@ -74,15 +74,11 @@ And thank you to everyone who has already contributed!
 
 ### Backers
 
-<a href="https://opencollective.com/iptv-org"><img src="https://opencollective.com/iptv-org/backers.svg?width=890" /></a>
-
 ### Contributors
-
-<a href="https://github.com/iptv-org/iptv/graphs/contributors"><img src="https://opencollective.com/iptv-org/contributors.svg?width=890" /></a>
 
 ## Legal
 
-No video files are stored in this repository. The repository simply contains user-submitted links to publicly available video stream URLs, which to the best of our knowledge have been intentionally made publicly by the copyright holders. If any links in these playlists infringe on your rights as a copyright holder, they may be removed by opening an [issue](https://github.com/iptv-org/iptv/issues/new?template=6_copyright-claim.yml). However, note that we have **no control** over the destination of the link, and just removing the link from the playlist will not remove its contents from the web. Note that linking does not directly infringe copyright because no copy is made on the site providing the link, and thus this is **not** a valid reason to send a DMCA notice to GitHub. To remove this content from the web, you should contact the web host that's actually hosting the content (**not** GitHub, nor the maintainers of this repository).
+No video files are stored in this repository. The repository simply contains user-submitted links to publicly available video stream URLs, which to the best of our knowledge have been intentionally made publicly by the copyright holders. If any links in these playlists infringe on your rights as a copyright holder, they may be removed by opening an [issue](https://github.com/jfvip/iptv/issues/new?template=6_copyright-claim.yml). However, note that we have **no control** over the destination of the link, and just removing the link from the playlist will not remove its contents from the web. Note that linking does not directly infringe copyright because no copy is made on the site providing the link, and thus this is **not** a valid reason to send a DMCA notice to GitHub. To remove this content from the web, you should contact the web host that's actually hosting the content (**not** GitHub, nor the maintainers of this repository).
 
 ## License
 

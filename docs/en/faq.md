@@ -5,7 +5,7 @@
 
 ### My favorite channel is not on the playlist.
 
-Start by asking our community for help via [Discussions](https://github.com/orgs/iptv-org/discussions). It is quite possible that someone already has a link to the channel you need and they just haven't added it to our playlist yet.
+Start by asking our community for help via [Discussions](https://github.com/jfvip/iptv/discussions). It is quite possible that someone already has a link to the channel you need and they just haven't added it to our playlist yet.
 
 But keep in mind that not all TV channels are available for viewing online, and in this case there is little we can do about it.
 

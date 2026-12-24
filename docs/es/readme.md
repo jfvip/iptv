@@ -1,4 +1,4 @@
-# IPTV [![update](https://github.com/iptv-org/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/iptv-org/iptv/actions/workflows/update.yml)
+# IPTV [![update](https://github.com/jfvip/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/jfvip/iptv/actions/workflows/update.yml)
 
 <!-- @auto-generated locales:start -->
 
@@ -35,7 +35,7 @@ La lista de reproducción principal que contiene todos los canales disponibles e
 <!-- @auto-generated playlists/main/index:start -->
 
 ```
-https://iptv-org.github.io/iptv/locales/es/index.m3u
+https://jfvip.github.io/iptv/locales/es/index.m3u
 ```
 
 <!-- @auto-generated playlists/main/index:end -->
@@ -52,7 +52,7 @@ Todos los datos de los canales se obtienen del repositorio [iptv-org/database](h
 
 ## API
 
-La documentación de la API se puede encontrar en el repositorio [iptv-org/api](https://github.com/iptv-org/api).
+Las listas de reproducción públicas generadas desde `streams/` se publican en `https://jfvip.github.io/iptv/`. Este fork ya no envía datos a `iptv-org/api`.
 
 ## Recursos
 
@@ -60,7 +60,7 @@ Los enlaces a otros recursos útiles relacionados con IPTV se pueden encontrar e
 
 ## Discusiones
 
-Si tienes alguna pregunta o idea, te damos la bienvenida a la sección de [Discusiones](https://github.com/orgs/iptv-org/discussions).
+Si tienes alguna pregunta o idea, te damos la bienvenida a la sección de [Discusiones](https://github.com/jfvip/iptv/discussions).
 
 ## Preguntas frecuentes
 
@@ -74,17 +74,13 @@ Por favor, asegúrate de leer la [Guía de contribución](../../CONTRIBUTING.md)
 
 ### Patrocinadores
 
-<a href="https://opencollective.com/iptv-org"><img src="https://opencollective.com/iptv-org/backers.svg?width=890" /></a>
-
 ### Colaboradores
-
-<a href="https://github.com/iptv-org/iptv/graphs/contributors"><img src="https://opencollective.com/iptv-org/contributors.svg?width=890" /></a>
 
 ## Legal
 
 En este repositorio no se almacena ningún archivo de video. El repositorio simplemente contiene enlaces enviados por los usuarios a URL de transmisiones de video disponibles públicamente, las cuales, según nuestro leal saber y entender, han sido puestas a disposición del público de forma intencionada por los titulares de los derechos de autor.
 
-Si algún enlace de estas listas de reproducción infringe tus derechos como titular de los derechos de autor, puede ser eliminado abriendo un [issue](https://github.com/iptv-org/iptv/issues/new?template=6_copyright-claim.yml). Sin embargo, ten en cuenta que **no tenemos control** sobre el destino del enlace, y el simple hecho de eliminar el enlace de la lista de reproducción no eliminará su contenido de la web.
+Si algún enlace de estas listas de reproducción infringe tus derechos como titular de los derechos de autor, puede ser eliminado abriendo un [issue](https://github.com/jfvip/iptv/issues/new?template=6_copyright-claim.yml). Sin embargo, ten en cuenta que **no tenemos control** sobre el destino del enlace, y el simple hecho de eliminar el enlace de la lista de reproducción no eliminará su contenido de la web.
 
 Ten en cuenta que enlazar no infringe directamente los derechos de autor porque no se realiza ninguna copia en el sitio que proporciona el enlace y, por lo tanto, este **no** es un motivo válido para enviar un aviso de DMCA a GitHub. Para eliminar este contenido de la web, debes ponerte en contacto con el proveedor de alojamiento web que realmente aloja el contenido (**no** con GitHub, ni con los responsables del mantenimiento de este repositorio).
 

@@ -16,7 +16,7 @@ import path from 'node:path'
 import fs from 'node:fs'
 
 export function hasValidDomain(string: string): boolean {
-  const FORBIDDEN_DOMAINS = ['iptv-org.github.io']
+  const FORBIDDEN_DOMAINS = ['iptv-org.github.io', 'jfvip.github.io']
   try {
     const parsedUrl = new URL(string)
     const hostname = parsedUrl.hostname
@@ -354,8 +354,8 @@ export async function loadDiscussions() {
     `
 
     const result = await octokit.graphql.paginate(query, {
-      owner: 'iptv-org',
-      repo: 'iptv',
+      owner: OWNER,
+      repo: REPO,
       orderBy: {
         field: 'CREATED_AT',
         direction: 'ASC'
