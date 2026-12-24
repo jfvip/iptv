@@ -1,10 +1,12 @@
-import { LOGS_DIR, STREAMS_DIR } from '../../constants'
+import { LOGS_DIR, PUBLIC_DIR, STREAMS_DIR } from '../../constants'
 import { Storage, File } from '@freearhey/storage-js'
 import { PlaylistParser } from '../../core'
 import { loadData, data } from '../../api'
 import { Logger } from '@freearhey/core'
 import uniqueId from 'lodash.uniqueid'
 import { Stream } from '../../models'
+import * as sdk from '@iptv-org/sdk'
+import path from 'node:path'
 import {
   IndexCategoryGenerator,
   IndexLanguageGenerator,
@@ -16,8 +18,7 @@ import {
   RegionsGenerator,
   SourcesGenerator,
   CitiesGenerator,
-  IndexGenerator,
-  RawGenerator
+  IndexGenerator
 } from '../../generators'
 
 async function main() {
@@ -35,34 +36,41 @@ async function main() {
   const files = await streamsStorage.list('**/*.m3u')
   let streams = await parser.parse(files)
   streams = streams.map((stream: Stream) => {
-    stream.setGuides(data.guidesGroupedByStreamId.get(stream.getId()))
+    const streamId = stream.getId()
+    if (!streamId) return stream
+    const guides = data.guidesGroupedByStreamId.get(streamId) || []
+    stream.setGuides(guides)
     return stream
   })
   const totalStreams = streams.count()
   logger.info(`found ${totalStreams} streams`)
 
-  logger.info('generating raw/...')
-  await new RawGenerator({ streams, logFile }).generate()
+  logger.info('copy internal playlist to raw/...')
+  await Storage.copy(STREAMS_DIR, path.join(PUBLIC_DIR, 'raw'))
 
   logger.info('create unique names...')
-  const channelCountries = new Map<string, Set<string>>()
+  const channelCountries = new Map<string | undefined, Set<string | undefined>>()
   streams.forEach((stream: Stream) => {
-    if (!channelCountries.has(stream.channelName)) {
-      channelCountries.set(stream.channelName, new Set())
+    const channel = stream.getChannel()
+    if (!channelCountries.has(channel?.name)) {
+      channelCountries.set(channel?.name, new Set())
     }
-    channelCountries.get(stream.channelName)!.add(stream.countryName)
+    channelCountries.get(channel?.name)!.add(channel?.getCountry()?.name)
   })
   for (const stream of streams.all()) {
-    const countries = channelCountries.get(stream.channelName)
+    const countries = channelCountries.get(stream.getChannel()?.name)
     stream.hasUniqueName = countries ? countries.size === 1 : false
   }
 
   logger.info('sorting streams...')
   streams = streams.sortBy(
     [
-      (stream: Stream) => stream.channelUniqueName,
-      (stream: Stream) => (stream.hasMainFeed ? 1 : 0),
-      (stream: Stream) => stream.feedName,
+      (stream: Stream) => {
+        const channel = stream.getChannel()
+        return `${channel?.name} (${channel?.getCountry()?.name})`
+      },
+      (stream: Stream) => (stream.getFeed()?.is_main ? 1 : 0),
+      (stream: Stream) => stream.getFeed()?.name,
       (stream: Stream) => (stream.isGeoBlocked ? -1 : 0),
       (stream: Stream) => (stream.isNot247 ? -1 : 0),
       (stream: Stream) => stream.getVerticalResolution()
@@ -109,6 +117,33 @@ async function main() {
 
   logger.info('generating index.language.m3u...')
   await new IndexLanguageGenerator({ streams, logFile }).generate()
+
+  const availableLocales = data.locales.filter(
+    (locale: sdk.Models.Locale) => locale.namespaces.length > 0
+  )
+
+  for (const locale of availableLocales.all()) {
+    logger.info(`generating locales/${locale.code}/...`)
+    data.locale = locale.code
+    await data.i18n.changeLanguage(locale.code)
+
+    await new CategoriesGenerator({ categories, streams, logFile, locale: locale.code }).generate()
+    await new CitiesGenerator({ cities, streams, logFile, locale: locale.code }).generate()
+    await new CountriesGenerator({ countries, streams, logFile, locale: locale.code }).generate()
+    await new LanguagesGenerator({ streams, logFile, locale: locale.code }).generate()
+    await new SubdivisionsGenerator({
+      subdivisions,
+      streams,
+      logFile,
+      locale: locale.code
+    }).generate()
+    await new RegionsGenerator({ streams, regions, logFile, locale: locale.code }).generate()
+    await new SourcesGenerator({ streams, logFile, locale: locale.code }).generate()
+    await new IndexCategoryGenerator({ streams, logFile, locale: locale.code }).generate()
+    await new IndexCountryGenerator({ streams, logFile, locale: locale.code }).generate()
+    await new IndexLanguageGenerator({ streams, logFile, locale: locale.code }).generate()
+    await new IndexGenerator({ streams, logFile, locale: locale.code }).generate()
+  }
 
   logger.info('saving generators.log...')
   const logStorage = new Storage(LOGS_DIR)

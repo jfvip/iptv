@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AnimaxAsia.sg@India",Animax Asia India (1080p) [Geo-blocked]
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="AnimaxAsia.sg@Taiwan",Animax Asia Taiwan
-http://125.227.210.55:3056/VideoInput/play.ts
 #EXTINF:-1 tvg-id="AniplusAsia.sg@SD",Aniplus Asia (720p) [Geo-blocked]
 https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
 #EXTINF:-1 tvg-id="AsianFoodNetwork.sg@Vietnam",Asian Food Network Vietnam (1080p)
@@ -18,8 +16,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@Thailand",Cartoon Network Asia Thailand
 http://103.148.210.190:8000/play/a14r
-#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@Thailand",Cartoon Network Asia Thailand
-http://103.253.74.210:7070/stream/118/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@Vietnam",Cartoon Network Asia Vietnam (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.16:8070
 #EXTINF:-1 tvg-id="CartoonitoAsia.sg@HD",Cartoonito Asia (720p)
@@ -79,3 +75,9 @@ http://168.196.127.137:6001/play/a03k/index.m3u8
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-id="NickelodeonAsia.sg@HD",Nickelodeon Asia HD (1080i)
 http://217.131.2.164:9999/stream/test/nickth/master.m3u8
+#EXTINF:-1 tvg-id="NickelodeonAsia.sg@HD",Nickelodeon Asia HD (1080i)
+http://62.210.114.45:4321/stream/nickth/master.m3u8
+#EXTINF:-1 tvg-id="HBOAsia.sg@HD",HBO Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+#EXTINF:-1 tvg-id="CinemaxAsia.sg@HD",Cinemax Asia HD (1080p)
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd

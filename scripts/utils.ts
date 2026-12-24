@@ -16,7 +16,7 @@ import path from 'node:path'
 import fs from 'node:fs'
 
 export function hasValidDomain(string: string): boolean {
-  const FORBIDDEN_DOMAINS = ['iptv-org.github.io', 'jfvip.github.io']
+  const FORBIDDEN_DOMAINS = ['iptv-org.github.io']
   try {
     const parsedUrl = new URL(string)
     const hostname = parsedUrl.hostname
@@ -141,12 +141,12 @@ export async function getStreamInfo(
   if (TESTING) {
     if (url.includes('.m3u8')) {
       data = fs.readFileSync(
-        path.resolve(__dirname, '../tests/__data__/input/playlist_update/playlist.m3u8'),
+        path.resolve(import.meta.dirname, '../tests/__data__/input/playlist_update/playlist.m3u8'),
         'utf8'
       )
     } else if (url.includes('.mpd')) {
       data = fs.readFileSync(
-        path.resolve(__dirname, '../tests/__data__/input/playlist_update/manifest.mpd'),
+        path.resolve(import.meta.dirname, '../tests/__data__/input/playlist_update/manifest.mpd'),
         'utf8'
       )
     }
@@ -354,8 +354,8 @@ export async function loadDiscussions() {
     `
 
     const result = await octokit.graphql.paginate(query, {
-      owner: OWNER,
-      repo: REPO,
+      owner: 'iptv-org',
+      repo: 'iptv',
       orderBy: {
         field: 'CREATED_AT',
         direction: 'ASC'

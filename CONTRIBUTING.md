@@ -1,5 +1,8 @@
 # Contributing Guide
 
+<!-- @auto-generated locales:start -->
+<!-- @auto-generated locales:end -->
+
 - [Introduction](#introduction)
 - [How to?](#how-to)
 - [Project Structure](#project-structure)
@@ -15,17 +18,17 @@
 You have several options:
 
 1. Create a new request using this [form](https://github.com/iptv-org/iptv/issues/new?assignees=&labels=streams:add&projects=&template=1_streams_add.yml&title=Add%3A+) and, if approved, the link will automatically be added to the playlist on the next update.
-2. Add the link to the playlist directly using a [pull request](https://github.com/iptv-org/iptv/pulls). See [Playlists](./docs/playlists.md).
+2. Add the link to the playlist directly using a [pull request](https://github.com/iptv-org/iptv/pulls). See [Playlists](./docs/en/guides/playlists.md).
 
 Regardless of which option you choose, please perform the following checks before posting your request:
 
-- Make sure you are using a valid [stream ID](./docs/stream-id.md).
+- Make sure you are using a valid [stream ID](./docs/en/guides/stream-id.md).
 - Make sure the channel is not on our blocklist. The easiest way to do this is through [iptv-org.github.io](https://iptv-org.github.io/).
 - Make sure the link is not already in the playlist by [searching](https://github.com/search?q=repo%3Aiptv-org%2Fiptv+http%3A%2F%2Fexample.com&type=code) the repository.
-- Make sure the link you want to add is stable and works properly. See [Stream Testing](./docs/stream-testing.md).
-- Make sure the link is not [geo-blocked](./docs/geo-blocking.md). If it is, do not forget to mention this in your request.
-- Make sure the link does not lead to a [Xtream Codes](./docs/xtream-codes.md) server. [Why don't you accept links to Xtream Codes servers?](./FAQ.md#why-dont-you-accept-links-to-xtream-codes-servers).
-- Make sure the link is not [tokenized](./docs/tokenized-links.md).
+- Make sure the link you want to add is stable and works properly. See [Stream Testing](./docs/en/guides/stream-testing.md).
+- Make sure the link is not [geo-blocked](./docs/en/guides/geo-blocking.md). If it is, do not forget to mention this in your request.
+- Make sure the link does not lead to a [Xtream Codes](./docs/en/guides/xtream-codes.md) server. [Why don't you accept links to Xtream Codes servers?](./FAQ.md#why-dont-you-accept-links-to-xtream-codes-servers).
+- Make sure the link is not [tokenized](./docs/en/guides/tokenized-links.md).
 - Make sure the link leads directly to the broadcast without unnecessary redirects.
 
 If the broadcast only works in certain countries or is periodically interrupted, please indicate this in your request.
@@ -50,7 +53,7 @@ Fill out this [form](https://github.com/iptv-org/iptv/issues/new?assignees=&labe
 The only thing before publishing your report is to make sure that:
 
 - The link is still in our playlists. You can verify this by [searching](https://github.com/search?q=repo%3Aiptv-org%2Fiptv+http%3A%2F%2Fexample.com&type=code) the repository.
-- The link is completely broken and is not just [geo-blocked](https://en.wikipedia.org/wiki/Geo-blocking). See [Stream Testing](./docs/stream-testing.md).
+- The link is completely broken and is not just [geo-blocked](https://en.wikipedia.org/wiki/Geo-blocking). See [Stream Testing](./docs/en/guides/stream-testing.md).
 
 **IMPORTANT:** An issue without a valid stream link will be closed immediately.
 
@@ -62,19 +65,30 @@ The channel will also be added to our [blocklist](https://github.com/iptv-org/da
 
 **IMPORTANT:** We only accept removal requests from channel owners and their official representatives. All other requests will be closed immediately.
 
+### How to translate documentation into another language?
+
+To add a new translation, simply create a new folder in [docs/](/docs) with the desired locale in the name and at least one `readme.md` file. Like this:
+
+```
+docs/
+  └─ fr/
+      └─ readme.md
+```
+
+The list of categories, languages, countries, subdivisions, cities and regions for each language in `docs/*/playlists.md` is automatically downloaded from the [iptv-org/database](https://github.com/iptv-org/database/tree/master/locales) with every update.
+
+Links to other translations in each file are also updated automatically.
+
 ## Project Structure
 
 - `.github/`
   - `DISCUSSION_TEMPLATE/`: Contains discussion templates for the repository.
   - `ISSUE_TEMPLATE/`: Contains issue templates for the repository.
-  - `workflows/`: Contains [GitHub Actions](https://docs.github.com/en/actions/quickstart) workflows. See [Workflows](./docs/workflows.md).
+  - `workflows/`: Contains [GitHub Actions](https://docs.github.com/en/actions/quickstart) workflows. See [Workflows](./docs/en/guides/workflows.md).
   - `CODE_OF_CONDUCT.md`: Rules you shouldn't break if you don't want to get banned.
-- `.readme/`
-  - `preview.png`: Image displayed in the `README.md`.
-  - `template.md`: Template configuration for `PLAYLISTS.md`.
-- `scripts/`: Contains internal utility scripts used in the repository. See [Scripts](./docs/scripts.md).
-- `streams/`: Contains internal playlists with all streams. See [Playlists](./docs/playlists.md).
+- `docs/`: Contains project documentation in various languages.
+- `scripts/`: Contains internal utility scripts used in the repository. See [Scripts](./docs/en/guides/scripts.md).
+- `streams/`: Contains internal playlists with all streams. See [Playlists](./docs/en/guides/playlists.md).
 - `tests/`: Contains test suites to validate project scripts.
 - `CONTRIBUTING.md`: The file you are currently reading.
-- `PLAYLISTS.md`: Automatically updated list of available playlists.
 - `README.md`: Project description and documentation overview.
