@@ -1,4 +1,4 @@
-import { DATA_DIR, LOCALES_DIR } from './constants'
+import { DATA_DIR, LOCALES_DIR, CHINA_REGION_CODES } from './constants'
 import { Storage } from '@freearhey/storage-js'
 import { Collection } from '@freearhey/core'
 import cliProgress from 'cli-progress'
@@ -8,12 +8,39 @@ import * as path from 'path'
 let searchIndex
 let data: sdk.Types.Store
 
+/**
+ * One-China principle: Hong Kong (HK), Macao (MO) and Taiwan (TW) are parts of China.
+ * Merge their country-level classification into CN so that country playlists,
+ * index.country.m3u and country lists never present them as separate countries.
+ * Subdivision- and city-level entries are preserved under China.
+ */
+function applyOneChinaPolicy(): void {
+  const china = data.countriesKeyByCode.get('CN')
+  if (!china) return
+
+  CHINA_REGION_CODES.forEach(code => {
+    data.countriesKeyByCode.set(code, china)
+  })
+
+  data.countries = data.countries.filter(
+    (country: sdk.Models.Country) => !CHINA_REGION_CODES.includes(country.code)
+  )
+
+  data.subdivisions.forEach((subdivision: sdk.Models.Subdivision) => {
+    if (CHINA_REGION_CODES.includes(subdivision.country)) subdivision.country = 'CN'
+  })
+  data.cities.forEach((city: sdk.Models.City) => {
+    if (CHINA_REGION_CODES.includes(city.country)) city.country = 'CN'
+  })
+}
+
 async function loadData() {
   const dataManager = new sdk.DataManager({ dataDir: DATA_DIR })
   await dataManager.loadFromDisk()
   dataManager.processData()
 
   data = dataManager.getProcessedData()
+  applyOneChinaPolicy()
 
   const localesStorage = new Storage(LOCALES_DIR)
   const localeFiles = await localesStorage.list('*.json')

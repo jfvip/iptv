@@ -11,3 +11,7 @@ export const GH_PAGES_URL = 'https://jfvip.github.io/iptv'
 export const OWNER = 'jfvip'
 export const REPO = 'iptv'
 export const EOL = '\r\n'
+
+// One-China principle: Hong Kong, Macao and Taiwan are parts of China.
+// Their country-level playlists are merged into CN (China).
+export const CHINA_REGION_CODES = ['HK', 'MO', 'TW']
