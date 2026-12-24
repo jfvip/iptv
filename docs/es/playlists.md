@@ -1288,8 +1288,6 @@ Lo mismo, pero dividido en archivos separados:
 - 🇵🇱 Polonia <code>https://jfvip.github.io/iptv/locales/es/countries/pl.m3u</code>
 - 🇵🇹 Portugal <code>https://jfvip.github.io/iptv/locales/es/countries/pt.m3u</code>
 - 🇵🇷 Puerto Rico <code>https://jfvip.github.io/iptv/locales/es/countries/pr.m3u</code>
-- 🇭🇰 RAE de Hong Kong (China) <code>https://jfvip.github.io/iptv/locales/es/countries/hk.m3u</code>
-- 🇲🇴 RAE de Macao (China) <code>https://jfvip.github.io/iptv/locales/es/countries/mo.m3u</code>
 - 🇬🇧 Reino Unido <code>https://jfvip.github.io/iptv/locales/es/countries/uk.m3u</code>
   - Escocia <code>https://jfvip.github.io/iptv/locales/es/subdivisions/gb-sct.m3u</code>
   - Gales <code>https://jfvip.github.io/iptv/locales/es/subdivisions/gb-wls.m3u</code>
@@ -1402,7 +1400,6 @@ Lo mismo, pero dividido en archivos separados:
 - 🇨🇭 Suiza <code>https://jfvip.github.io/iptv/locales/es/countries/ch.m3u</code>
 - 🇸🇷 Surinam <code>https://jfvip.github.io/iptv/locales/es/countries/sr.m3u</code>
 - 🇹🇭 Tailandia <code>https://jfvip.github.io/iptv/locales/es/countries/th.m3u</code>
-- 🇹🇼 Taiwán <code>https://jfvip.github.io/iptv/locales/es/countries/tw.m3u</code>
 - 🇹🇿 Tanzania <code>https://jfvip.github.io/iptv/locales/es/countries/tz.m3u</code>
 - 🇹🇯 Tayikistán <code>https://jfvip.github.io/iptv/locales/es/countries/tj.m3u</code>
 - 🇹🇬 Togo <code>https://jfvip.github.io/iptv/locales/es/countries/tg.m3u</code>

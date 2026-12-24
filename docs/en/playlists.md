@@ -723,7 +723,6 @@ Same thing, but split up into separate files:
 - 🇬🇾 Guyana <code>https://jfvip.github.io/iptv/countries/gy.m3u</code>
 - 🇭🇹 Haiti <code>https://jfvip.github.io/iptv/countries/ht.m3u</code>
 - 🇭🇳 Honduras <code>https://jfvip.github.io/iptv/countries/hn.m3u</code>
-- 🇭🇰 Hong Kong <code>https://jfvip.github.io/iptv/countries/hk.m3u</code>
 - 🇭🇺 Hungary <code>https://jfvip.github.io/iptv/countries/hu.m3u</code>
 - 🇮🇸 Iceland <code>https://jfvip.github.io/iptv/countries/is.m3u</code>
 - 🇮🇳 India <code>https://jfvip.github.io/iptv/countries/in.m3u</code>
@@ -832,7 +831,6 @@ Same thing, but split up into separate files:
 - 🇱🇮 Liechtenstein <code>https://jfvip.github.io/iptv/countries/li.m3u</code>
 - 🇱🇹 Lithuania <code>https://jfvip.github.io/iptv/countries/lt.m3u</code>
 - 🇱🇺 Luxembourg <code>https://jfvip.github.io/iptv/countries/lu.m3u</code>
-- 🇲🇴 Macao <code>https://jfvip.github.io/iptv/countries/mo.m3u</code>
 - 🇲🇬 Madagascar <code>https://jfvip.github.io/iptv/countries/mg.m3u</code>
 - 🇲🇼 Malawi <code>https://jfvip.github.io/iptv/countries/mw.m3u</code>
 - 🇲🇾 Malaysia <code>https://jfvip.github.io/iptv/countries/my.m3u</code>
@@ -1118,7 +1116,6 @@ Same thing, but split up into separate files:
 - 🇸🇪 Sweden <code>https://jfvip.github.io/iptv/countries/se.m3u</code>
 - 🇨🇭 Switzerland <code>https://jfvip.github.io/iptv/countries/ch.m3u</code>
 - 🇸🇾 Syria <code>https://jfvip.github.io/iptv/countries/sy.m3u</code>
-- 🇹🇼 Taiwan <code>https://jfvip.github.io/iptv/countries/tw.m3u</code>
 - 🇹🇯 Tajikistan <code>https://jfvip.github.io/iptv/countries/tj.m3u</code>
 - 🇹🇿 Tanzania <code>https://jfvip.github.io/iptv/countries/tz.m3u</code>
 - 🇹🇭 Thailand <code>https://jfvip.github.io/iptv/countries/th.m3u</code>
