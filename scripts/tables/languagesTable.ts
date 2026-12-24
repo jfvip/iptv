@@ -22,7 +22,7 @@ export class LanguagesTable implements Table {
             'ZZ',
             'Undefined',
             logItem.count.toString(),
-            `<code>https://iptv-org.github.io/iptv/${logItem.filepath}</code>`
+            `<code>https://jfvip.github.io/iptv/${logItem.filepath}</code>`
           ])
 
           return
@@ -38,7 +38,7 @@ export class LanguagesTable implements Table {
           language.name,
           language.name,
           logItem.count.toString(),
-          `<code>https://iptv-org.github.io/iptv/${logItem.filepath}</code>`
+          `<code>https://jfvip.github.io/iptv/${logItem.filepath}</code>`
         ])
       })
 

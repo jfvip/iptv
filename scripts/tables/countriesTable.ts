@@ -34,7 +34,7 @@ export class CountriesTable implements Table {
       const countryItem: ListItem = {
         index: country.name,
         count: 0,
-        link: `https://iptv-org.github.io/iptv/countries/${countryCode.toLowerCase()}.m3u`,
+        link: `https://jfvip.github.io/iptv/countries/${countryCode.toLowerCase()}.m3u`,
         name: `${country.flag} ${country.name}`,
         children: new Collection()
       }
@@ -68,7 +68,7 @@ export class CountriesTable implements Table {
             index: subdivision.name,
             name: subdivision.name,
             count: 0,
-            link: `https://iptv-org.github.io/iptv/subdivisions/${subdivisionCode.toLowerCase()}.m3u`,
+            link: `https://jfvip.github.io/iptv/subdivisions/${subdivisionCode.toLowerCase()}.m3u`,
             children: new Collection<ListItem>()
           }
 
@@ -88,7 +88,7 @@ export class CountriesTable implements Table {
               index: city.name,
               name: city.name,
               count: citiesLogItem.count,
-              link: `https://iptv-org.github.io/iptv/${citiesLogItem.filepath}`,
+              link: `https://jfvip.github.io/iptv/${citiesLogItem.filepath}`,
               children: new Collection<ListItem>()
             })
           })
@@ -109,7 +109,7 @@ export class CountriesTable implements Table {
             index: city.name,
             name: city.name,
             count: citiesLogItem.count,
-            link: `https://iptv-org.github.io/iptv/${citiesLogItem.filepath}`,
+            link: `https://jfvip.github.io/iptv/${citiesLogItem.filepath}`,
             children: new Collection()
           })
         })
@@ -129,7 +129,7 @@ export class CountriesTable implements Table {
         index: 'ZZ',
         name: '🌐 International',
         count: internationalLogItem.count,
-        link: `https://iptv-org.github.io/iptv/${internationalLogItem.filepath}`,
+        link: `https://jfvip.github.io/iptv/${internationalLogItem.filepath}`,
         children: new Collection()
       })
     }
@@ -143,7 +143,7 @@ export class CountriesTable implements Table {
         index: 'ZZZ',
         name: 'Undefined',
         count: undefinedLogItem.count,
-        link: `https://iptv-org.github.io/iptv/${undefinedLogItem.filepath}`,
+        link: `https://jfvip.github.io/iptv/${undefinedLogItem.filepath}`,
         children: new Collection()
       })
     }

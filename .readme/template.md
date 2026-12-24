@@ -1,6 +1,6 @@
 ## Playlists
 
-There are several versions of playlists that differ in the way they are grouped. As of January 30th, 2024, we have stopped distributing NSFW channels. For more information, please look at [this issue](https://github.com/iptv-org/iptv/issues/15723).
+There are several versions of playlists that differ in the way they are grouped. As of January 30th, 2024, we have stopped distributing NSFW channels. For more information, please look at [this issue](https://github.com/jfvip/iptv/discussions).
 
 ### Grouped by category
 
@@ -11,7 +11,7 @@ Playlists in which channels are grouped by category.
 <br>
 
 ```
-https://iptv-org.github.io/iptv/index.category.m3u
+https://jfvip.github.io/iptv/index.category.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -30,7 +30,7 @@ Playlists in which channels are grouped by the language in which they are broadc
 <br>
 
 ```
-https://iptv-org.github.io/iptv/index.language.m3u
+https://jfvip.github.io/iptv/index.language.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -50,7 +50,7 @@ Playlists in which channels are grouped by broadcast area.
 #### Countries
 
 ```
-https://iptv-org.github.io/iptv/index.country.m3u
+https://jfvip.github.io/iptv/index.country.m3u
 ```
 
 Same thing, but split up into separate files:
@@ -76,7 +76,7 @@ Playlists in which channels are grouped by broadcast source.
 To use the playlist, simply replace `<FILENAME>` in the link below with the name of one of the files in the [streams](streams) folder.
 
 ```
-https://iptv-org.github.io/iptv/sources/<FILENAME>.m3u
+https://jfvip.github.io/iptv/sources/<FILENAME>.m3u
 ```
 
 </details>
@@ -84,5 +84,5 @@ https://iptv-org.github.io/iptv/sources/<FILENAME>.m3u
 Also, any of our internal playlists are available in raw form (without any filtering or sorting) at this link:
 
 ```
-https://iptv-org.github.io/iptv/raw/<FILENAME>.m3u
+https://jfvip.github.io/iptv/raw/<FILENAME>.m3u
 ```

@@ -31,7 +31,7 @@ export class RegionsTable implements Table {
       items.add({
         name: region.name,
         count: logItem.count,
-        link: `https://iptv-org.github.io/iptv/${logItem.filepath}`
+        link: `https://jfvip.github.io/iptv/${logItem.filepath}`
       })
     })
 

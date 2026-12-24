@@ -6,6 +6,7 @@ export const API_DIR = process.env.API_DIR || './.api'
 export const DATA_DIR = process.env.DATA_DIR || './temp/data'
 export const LOGS_DIR = process.env.LOGS_DIR || './temp/logs'
 export const TESTING = process.env.NODE_ENV === 'test' ? true : false
-export const OWNER = 'iptv-org'
+export const OWNER = 'jfvip'
 export const REPO = 'iptv'
+export const PLAYLISTS_URL = 'https://jfvip.github.io/iptv'
 export const EOL = '\r\n'
