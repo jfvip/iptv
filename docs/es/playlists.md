@@ -56,7 +56,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Motor</td><td align="right">33</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/auto.m3u</code></td></tr>
     <tr><td>Mujeres</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/woman.m3u</code></td></tr>
     <tr><td>Música</td><td align="right">771</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/music.m3u</code></td></tr>
-    <tr><td>Noticias</td><td align="right">1091</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/news.m3u</code></td></tr>
+    <tr><td>Noticias</td><td align="right">1092</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/news.m3u</code></td></tr>
     <tr><td>Público</td><td align="right">47</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/public.m3u</code></td></tr>
     <tr><td>Relax</td><td align="right">13</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/relax.m3u</code></td></tr>
     <tr><td>Religión</td><td align="right">837</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/religious.m3u</code></td></tr>
@@ -64,7 +64,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Tienda</td><td align="right">79</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/shop.m3u</code></td></tr>
     <tr><td>Viajes</td><td align="right">64</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/travel.m3u</code></td></tr>
     <tr><td>XXX</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/xxx.m3u</code></td></tr>
-    <tr><td>Sin definir</td><td align="right">1375</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/undefined.m3u</code></td></tr>
+    <tr><td>Sin definir</td><td align="right">1374</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
 
