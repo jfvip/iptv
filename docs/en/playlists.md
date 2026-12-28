@@ -42,9 +42,9 @@ Same thing, but split up into separate files:
     <tr><td>Culture</td><td align="right">200</td><td nowrap><code>https://jfvip.github.io/iptv/categories/culture.m3u</code></td></tr>
     <tr><td>Documentary</td><td align="right">238</td><td nowrap><code>https://jfvip.github.io/iptv/categories/documentary.m3u</code></td></tr>
     <tr><td>Education</td><td align="right">210</td><td nowrap><code>https://jfvip.github.io/iptv/categories/education.m3u</code></td></tr>
-    <tr><td>Entertainment</td><td align="right">926</td><td nowrap><code>https://jfvip.github.io/iptv/categories/entertainment.m3u</code></td></tr>
+    <tr><td>Entertainment</td><td align="right">928</td><td nowrap><code>https://jfvip.github.io/iptv/categories/entertainment.m3u</code></td></tr>
     <tr><td>Family</td><td align="right">60</td><td nowrap><code>https://jfvip.github.io/iptv/categories/family.m3u</code></td></tr>
-    <tr><td>General</td><td align="right">2918</td><td nowrap><code>https://jfvip.github.io/iptv/categories/general.m3u</code></td></tr>
+    <tr><td>General</td><td align="right">2923</td><td nowrap><code>https://jfvip.github.io/iptv/categories/general.m3u</code></td></tr>
     <tr><td>Interactive</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/categories/interactive.m3u</code></td></tr>
     <tr><td>Kids</td><td align="right">452</td><td nowrap><code>https://jfvip.github.io/iptv/categories/kids.m3u</code></td></tr>
     <tr><td>Legislative</td><td align="right">174</td><td nowrap><code>https://jfvip.github.io/iptv/categories/legislative.m3u</code></td></tr>
@@ -55,7 +55,7 @@ Same thing, but split up into separate files:
     <tr><td>Outdoor</td><td align="right">73</td><td nowrap><code>https://jfvip.github.io/iptv/categories/outdoor.m3u</code></td></tr>
     <tr><td>Public</td><td align="right">47</td><td nowrap><code>https://jfvip.github.io/iptv/categories/public.m3u</code></td></tr>
     <tr><td>Relax</td><td align="right">13</td><td nowrap><code>https://jfvip.github.io/iptv/categories/relax.m3u</code></td></tr>
-    <tr><td>Religious</td><td align="right">837</td><td nowrap><code>https://jfvip.github.io/iptv/categories/religious.m3u</code></td></tr>
+    <tr><td>Religious</td><td align="right">833</td><td nowrap><code>https://jfvip.github.io/iptv/categories/religious.m3u</code></td></tr>
     <tr><td>Science</td><td align="right">23</td><td nowrap><code>https://jfvip.github.io/iptv/categories/science.m3u</code></td></tr>
     <tr><td>Series</td><td align="right">469</td><td nowrap><code>https://jfvip.github.io/iptv/categories/series.m3u</code></td></tr>
     <tr><td>Shop</td><td align="right">79</td><td nowrap><code>https://jfvip.github.io/iptv/categories/shop.m3u</code></td></tr>
@@ -64,7 +64,7 @@ Same thing, but split up into separate files:
     <tr><td>Weather</td><td align="right">19</td><td nowrap><code>https://jfvip.github.io/iptv/categories/weather.m3u</code></td></tr>
     <tr><td>Woman</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/categories/woman.m3u</code></td></tr>
     <tr><td>XXX</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/categories/xxx.m3u</code></td></tr>
-    <tr><td>Undefined</td><td align="right">1372</td><td nowrap><code>https://jfvip.github.io/iptv/categories/undefined.m3u</code></td></tr>
+    <tr><td>Undefined</td><td align="right">1365</td><td nowrap><code>https://jfvip.github.io/iptv/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
 
@@ -107,7 +107,7 @@ Same thing, but split up into separate files:
     <tr><td>Algerian Sign Language</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/asp.m3u</code></td></tr>
     <tr><td>Alur</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/alz.m3u</code></td></tr>
     <tr><td>Amharic</td><td align="right">7</td><td nowrap><code>https://jfvip.github.io/iptv/languages/amh.m3u</code></td></tr>
-    <tr><td>Arabic</td><td align="right">473</td><td nowrap><code>https://jfvip.github.io/iptv/languages/ara.m3u</code></td></tr>
+    <tr><td>Arabic</td><td align="right">472</td><td nowrap><code>https://jfvip.github.io/iptv/languages/ara.m3u</code></td></tr>
     <tr><td>Armenian</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/languages/hye.m3u</code></td></tr>
     <tr><td>Assamese</td><td align="right">16</td><td nowrap><code>https://jfvip.github.io/iptv/languages/asm.m3u</code></td></tr>
     <tr><td>Assyrian Neo-Aramaic</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/aii.m3u</code></td></tr>
@@ -144,7 +144,7 @@ Same thing, but split up into separate files:
     <tr><td>Dutch</td><td align="right">189</td><td nowrap><code>https://jfvip.github.io/iptv/languages/nld.m3u</code></td></tr>
     <tr><td>Dyula</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/dyu.m3u</code></td></tr>
     <tr><td>Egyptian Arabic</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/arz.m3u</code></td></tr>
-    <tr><td>English</td><td align="right">2948</td><td nowrap><code>https://jfvip.github.io/iptv/languages/eng.m3u</code></td></tr>
+    <tr><td>English</td><td align="right">2947</td><td nowrap><code>https://jfvip.github.io/iptv/languages/eng.m3u</code></td></tr>
     <tr><td>Estonian</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/languages/est.m3u</code></td></tr>
     <tr><td>Ewe</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/ewe.m3u</code></td></tr>
     <tr><td>Fataleka</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/far.m3u</code></td></tr>
@@ -291,12 +291,12 @@ Same thing, but split up into separate files:
     <tr><td>Tok Pisin</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/tpi.m3u</code></td></tr>
     <tr><td>Tooro</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/languages/ttj.m3u</code></td></tr>
     <tr><td>Tsonga</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/tso.m3u</code></td></tr>
-    <tr><td>Turkish</td><td align="right">179</td><td nowrap><code>https://jfvip.github.io/iptv/languages/tur.m3u</code></td></tr>
+    <tr><td>Turkish</td><td align="right">178</td><td nowrap><code>https://jfvip.github.io/iptv/languages/tur.m3u</code></td></tr>
     <tr><td>Turkmen</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/languages/tuk.m3u</code></td></tr>
     <tr><td>Uighur</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/languages/uig.m3u</code></td></tr>
     <tr><td>Ukrainian</td><td align="right">137</td><td nowrap><code>https://jfvip.github.io/iptv/languages/ukr.m3u</code></td></tr>
     <tr><td>Undetermined</td><td align="right">8</td><td nowrap><code>https://jfvip.github.io/iptv/languages/und.m3u</code></td></tr>
-    <tr><td>Urdu</td><td align="right">86</td><td nowrap><code>https://jfvip.github.io/iptv/languages/urd.m3u</code></td></tr>
+    <tr><td>Urdu</td><td align="right">85</td><td nowrap><code>https://jfvip.github.io/iptv/languages/urd.m3u</code></td></tr>
     <tr><td>Uzbek</td><td align="right">8</td><td nowrap><code>https://jfvip.github.io/iptv/languages/uzb.m3u</code></td></tr>
     <tr><td>Venda</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/ven.m3u</code></td></tr>
     <tr><td>Vietnamese</td><td align="right">122</td><td nowrap><code>https://jfvip.github.io/iptv/languages/vie.m3u</code></td></tr>
