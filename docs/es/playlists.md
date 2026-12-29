@@ -45,7 +45,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Documental</td><td align="right">238</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/documentary.m3u</code></td></tr>
     <tr><td>Educación</td><td align="right">210</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/education.m3u</code></td></tr>
     <tr><td>Empresa</td><td align="right">80</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/business.m3u</code></td></tr>
-    <tr><td>Entretenimiento</td><td align="right">928</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/entertainment.m3u</code></td></tr>
+    <tr><td>Entretenimiento</td><td align="right">927</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/entertainment.m3u</code></td></tr>
     <tr><td>Estilo de vida</td><td align="right">158</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/lifestyle.m3u</code></td></tr>
     <tr><td>Familiar</td><td align="right">60</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/family.m3u</code></td></tr>
     <tr><td>General</td><td align="right">2923</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/general.m3u</code></td></tr>
@@ -60,7 +60,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Público</td><td align="right">47</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/public.m3u</code></td></tr>
     <tr><td>Relax</td><td align="right">13</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/relax.m3u</code></td></tr>
     <tr><td>Religión</td><td align="right">833</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/religious.m3u</code></td></tr>
-    <tr><td>Series</td><td align="right">469</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/series.m3u</code></td></tr>
+    <tr><td>Series</td><td align="right">468</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/series.m3u</code></td></tr>
     <tr><td>Tienda</td><td align="right">79</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/shop.m3u</code></td></tr>
     <tr><td>Viajes</td><td align="right">64</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/travel.m3u</code></td></tr>
     <tr><td>XXX</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/xxx.m3u</code></td></tr>
@@ -155,7 +155,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Divehi</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/div.m3u</code></td></tr>
     <tr><td>Eslovaco</td><td align="right">72</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/slk.m3u</code></td></tr>
     <tr><td>Esloveno</td><td align="right">14</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/slv.m3u</code></td></tr>
-    <tr><td>Español</td><td align="right">2461</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/spa.m3u</code></td></tr>
+    <tr><td>Español</td><td align="right">2459</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/spa.m3u</code></td></tr>
     <tr><td>Estonio</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/est.m3u</code></td></tr>
     <tr><td>Euskera</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/eus.m3u</code></td></tr>
     <tr><td>Ewé</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/ewe.m3u</code></td></tr>

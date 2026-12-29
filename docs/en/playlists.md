@@ -42,7 +42,7 @@ Same thing, but split up into separate files:
     <tr><td>Culture</td><td align="right">200</td><td nowrap><code>https://jfvip.github.io/iptv/categories/culture.m3u</code></td></tr>
     <tr><td>Documentary</td><td align="right">238</td><td nowrap><code>https://jfvip.github.io/iptv/categories/documentary.m3u</code></td></tr>
     <tr><td>Education</td><td align="right">210</td><td nowrap><code>https://jfvip.github.io/iptv/categories/education.m3u</code></td></tr>
-    <tr><td>Entertainment</td><td align="right">928</td><td nowrap><code>https://jfvip.github.io/iptv/categories/entertainment.m3u</code></td></tr>
+    <tr><td>Entertainment</td><td align="right">927</td><td nowrap><code>https://jfvip.github.io/iptv/categories/entertainment.m3u</code></td></tr>
     <tr><td>Family</td><td align="right">60</td><td nowrap><code>https://jfvip.github.io/iptv/categories/family.m3u</code></td></tr>
     <tr><td>General</td><td align="right">2923</td><td nowrap><code>https://jfvip.github.io/iptv/categories/general.m3u</code></td></tr>
     <tr><td>Interactive</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/categories/interactive.m3u</code></td></tr>
@@ -57,7 +57,7 @@ Same thing, but split up into separate files:
     <tr><td>Relax</td><td align="right">13</td><td nowrap><code>https://jfvip.github.io/iptv/categories/relax.m3u</code></td></tr>
     <tr><td>Religious</td><td align="right">833</td><td nowrap><code>https://jfvip.github.io/iptv/categories/religious.m3u</code></td></tr>
     <tr><td>Science</td><td align="right">23</td><td nowrap><code>https://jfvip.github.io/iptv/categories/science.m3u</code></td></tr>
-    <tr><td>Series</td><td align="right">469</td><td nowrap><code>https://jfvip.github.io/iptv/categories/series.m3u</code></td></tr>
+    <tr><td>Series</td><td align="right">468</td><td nowrap><code>https://jfvip.github.io/iptv/categories/series.m3u</code></td></tr>
     <tr><td>Shop</td><td align="right">79</td><td nowrap><code>https://jfvip.github.io/iptv/categories/shop.m3u</code></td></tr>
     <tr><td>Sports</td><td align="right">544</td><td nowrap><code>https://jfvip.github.io/iptv/categories/sports.m3u</code></td></tr>
     <tr><td>Travel</td><td align="right">64</td><td nowrap><code>https://jfvip.github.io/iptv/categories/travel.m3u</code></td></tr>
@@ -266,7 +266,7 @@ Same thing, but split up into separate files:
     <tr><td>South African Sign Language</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/sfs.m3u</code></td></tr>
     <tr><td>South Ndebele</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/nbl.m3u</code></td></tr>
     <tr><td>Southern Samo</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/sbd.m3u</code></td></tr>
-    <tr><td>Spanish</td><td align="right">2461</td><td nowrap><code>https://jfvip.github.io/iptv/languages/spa.m3u</code></td></tr>
+    <tr><td>Spanish</td><td align="right">2459</td><td nowrap><code>https://jfvip.github.io/iptv/languages/spa.m3u</code></td></tr>
     <tr><td>Standard Arabic</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/languages/arb.m3u</code></td></tr>
     <tr><td>Sudanese Creole Arabic</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/languages/pga.m3u</code></td></tr>
     <tr><td>Sundanese</td><td align="right">4</td><td nowrap><code>https://jfvip.github.io/iptv/languages/sun.m3u</code></td></tr>
