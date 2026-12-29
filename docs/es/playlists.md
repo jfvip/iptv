@@ -53,7 +53,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Institucional</td><td align="right">174</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/legislative.m3u</code></td></tr>
     <tr><td>Interactivo</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/interactive.m3u</code></td></tr>
     <tr><td>Meteorología</td><td align="right">19</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/weather.m3u</code></td></tr>
-    <tr><td>Motor</td><td align="right">33</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/auto.m3u</code></td></tr>
+    <tr><td>Motor</td><td align="right">34</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/auto.m3u</code></td></tr>
     <tr><td>Mujeres</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/woman.m3u</code></td></tr>
     <tr><td>Música</td><td align="right">772</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/music.m3u</code></td></tr>
     <tr><td>Noticias</td><td align="right">1089</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/news.m3u</code></td></tr>
@@ -64,7 +64,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Tienda</td><td align="right">79</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/shop.m3u</code></td></tr>
     <tr><td>Viajes</td><td align="right">64</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/travel.m3u</code></td></tr>
     <tr><td>XXX</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/xxx.m3u</code></td></tr>
-    <tr><td>Sin definir</td><td align="right">1365</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/undefined.m3u</code></td></tr>
+    <tr><td>Sin definir</td><td align="right">1364</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
 

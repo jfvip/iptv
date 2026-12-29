@@ -34,7 +34,7 @@ Same thing, but split up into separate files:
   </thead>
   <tbody>
     <tr><td>Animation</td><td align="right">177</td><td nowrap><code>https://jfvip.github.io/iptv/categories/animation.m3u</code></td></tr>
-    <tr><td>Auto</td><td align="right">33</td><td nowrap><code>https://jfvip.github.io/iptv/categories/auto.m3u</code></td></tr>
+    <tr><td>Auto</td><td align="right">34</td><td nowrap><code>https://jfvip.github.io/iptv/categories/auto.m3u</code></td></tr>
     <tr><td>Business</td><td align="right">80</td><td nowrap><code>https://jfvip.github.io/iptv/categories/business.m3u</code></td></tr>
     <tr><td>Classic</td><td align="right">88</td><td nowrap><code>https://jfvip.github.io/iptv/categories/classic.m3u</code></td></tr>
     <tr><td>Comedy</td><td align="right">184</td><td nowrap><code>https://jfvip.github.io/iptv/categories/comedy.m3u</code></td></tr>
@@ -64,7 +64,7 @@ Same thing, but split up into separate files:
     <tr><td>Weather</td><td align="right">19</td><td nowrap><code>https://jfvip.github.io/iptv/categories/weather.m3u</code></td></tr>
     <tr><td>Woman</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/categories/woman.m3u</code></td></tr>
     <tr><td>XXX</td><td align="right">0</td><td nowrap><code>https://jfvip.github.io/iptv/categories/xxx.m3u</code></td></tr>
-    <tr><td>Undefined</td><td align="right">1365</td><td nowrap><code>https://jfvip.github.io/iptv/categories/undefined.m3u</code></td></tr>
+    <tr><td>Undefined</td><td align="right">1364</td><td nowrap><code>https://jfvip.github.io/iptv/categories/undefined.m3u</code></td></tr>
   </tbody>
 </table>
 
