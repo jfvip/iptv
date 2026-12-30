@@ -40,7 +40,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Clásicos</td><td align="right">88</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/classic.m3u</code></td></tr>
     <tr><td>Cocina</td><td align="right">61</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/cooking.m3u</code></td></tr>
     <tr><td>Comedia</td><td align="right">184</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/comedy.m3u</code></td></tr>
-    <tr><td>Cultura</td><td align="right">200</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/culture.m3u</code></td></tr>
+    <tr><td>Cultura</td><td align="right">199</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/culture.m3u</code></td></tr>
     <tr><td>Deportes</td><td align="right">544</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/sports.m3u</code></td></tr>
     <tr><td>Documental</td><td align="right">238</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/documentary.m3u</code></td></tr>
     <tr><td>Educación</td><td align="right">210</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/education.m3u</code></td></tr>
@@ -48,7 +48,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Entretenimiento</td><td align="right">927</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/entertainment.m3u</code></td></tr>
     <tr><td>Estilo de vida</td><td align="right">158</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/lifestyle.m3u</code></td></tr>
     <tr><td>Familiar</td><td align="right">60</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/family.m3u</code></td></tr>
-    <tr><td>General</td><td align="right">2922</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/general.m3u</code></td></tr>
+    <tr><td>General</td><td align="right">2918</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/general.m3u</code></td></tr>
     <tr><td>Infantil</td><td align="right">452</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/kids.m3u</code></td></tr>
     <tr><td>Institucional</td><td align="right">174</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/legislative.m3u</code></td></tr>
     <tr><td>Interactivo</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/categories/interactive.m3u</code></td></tr>
@@ -155,7 +155,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Divehi</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/div.m3u</code></td></tr>
     <tr><td>Eslovaco</td><td align="right">72</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/slk.m3u</code></td></tr>
     <tr><td>Esloveno</td><td align="right">14</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/slv.m3u</code></td></tr>
-    <tr><td>Español</td><td align="right">2459</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/spa.m3u</code></td></tr>
+    <tr><td>Español</td><td align="right">2457</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/spa.m3u</code></td></tr>
     <tr><td>Estonio</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/est.m3u</code></td></tr>
     <tr><td>Euskera</td><td align="right">9</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/eus.m3u</code></td></tr>
     <tr><td>Ewé</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/ewe.m3u</code></td></tr>
@@ -163,7 +163,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Filipino</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/fil.m3u</code></td></tr>
     <tr><td>Finés</td><td align="right">22</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/fin.m3u</code></td></tr>
     <tr><td>Fon</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/fon.m3u</code></td></tr>
-    <tr><td>Francés</td><td align="right">520</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/fra.m3u</code></td></tr>
+    <tr><td>Francés</td><td align="right">519</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/fra.m3u</code></td></tr>
     <tr><td>Frisón occidental</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/fry.m3u</code></td></tr>
     <tr><td>Fula</td><td align="right">3</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/ful.m3u</code></td></tr>
     <tr><td>Gaélico escocés</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/gla.m3u</code></td></tr>
@@ -185,7 +185,7 @@ Lo mismo, pero dividido en archivos separados:
     <tr><td>Hmong</td><td align="right">2</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/hmn.m3u</code></td></tr>
     <tr><td>Húngaro</td><td align="right">172</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/hun.m3u</code></td></tr>
     <tr><td>Indonesio</td><td align="right">175</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/ind.m3u</code></td></tr>
-    <tr><td>Inglés</td><td align="right">2947</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/eng.m3u</code></td></tr>
+    <tr><td>Inglés</td><td align="right">2945</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/eng.m3u</code></td></tr>
     <tr><td>Inuktitut</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/iku.m3u</code></td></tr>
     <tr><td>Irlandés</td><td align="right">5</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/gle.m3u</code></td></tr>
     <tr><td>Isekiri</td><td align="right">1</td><td nowrap><code>https://jfvip.github.io/iptv/locales/es/languages/its.m3u</code></td></tr>
@@ -908,7 +908,6 @@ Lo mismo, pero dividido en archivos separados:
     - Las Vegas <code>https://jfvip.github.io/iptv/locales/es/cities/uslas.m3u</code>
   - Nueva Jersey <code>https://jfvip.github.io/iptv/locales/es/subdivisions/us-nj.m3u</code>
     - Newark <code>https://jfvip.github.io/iptv/locales/es/cities/usewr.m3u</code>
-    - Paterson <code>https://jfvip.github.io/iptv/locales/es/cities/uspat.m3u</code>
     - Trenton <code>https://jfvip.github.io/iptv/locales/es/cities/usttn.m3u</code>
   - Nueva York <code>https://jfvip.github.io/iptv/locales/es/subdivisions/us-ny.m3u</code>
     - Albany <code>https://jfvip.github.io/iptv/locales/es/cities/usalb.m3u</code>
@@ -953,7 +952,6 @@ Lo mismo, pero dividido en archivos separados:
     - Fort Worth <code>https://jfvip.github.io/iptv/locales/es/cities/usfwt.m3u</code>
     - Fredericksburg <code>https://jfvip.github.io/iptv/locales/es/cities/usfxg.m3u</code>
     - Galveston <code>https://jfvip.github.io/iptv/locales/es/cities/usgls.m3u</code>
-    - Garland <code>https://jfvip.github.io/iptv/locales/es/cities/usgrx.m3u</code>
     - Houston <code>https://jfvip.github.io/iptv/locales/es/cities/ushou.m3u</code>
     - San Antonio <code>https://jfvip.github.io/iptv/locales/es/cities/ussat.m3u</code>
     - Snyder <code>https://jfvip.github.io/iptv/locales/es/cities/ussnk.m3u</code>
